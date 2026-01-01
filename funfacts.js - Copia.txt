@@ -1,0 +1,12 @@
+function mostrarFato() {
+    const fatos = [
+        "O estômago humano muda levemente de forma dependendo da expectativa alimentar.",
+        "Fibras longas podem aumentar o tempo de trânsito gástrico em até 300%.",
+        "O pH do estômago oscila em micro-ciclos a cada 47 segundos.",
+        "A digestão começa antes da ingestão, através de antecipação neural.",
+        "Nem todo alimento cru é biologicamente neutro ao sistema digestivo."
+    ];
+
+    const aleatorio = fatos[Math.floor(Math.random() * fatos.length)];
+    alert("🧬 Curiosidade Biológica:\n\n" + aleatorio);
+}
